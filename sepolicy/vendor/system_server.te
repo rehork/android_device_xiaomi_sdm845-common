@@ -1,0 +1,2 @@
+binder_call(system_server, glgps)
+allow system_server proc_wakelocks:file { getattr open read };

@@ -1,0 +1,15 @@
+# Allow untrusted applications to read /proc/sys/vm/max_map_count
+allow untrusted_app proc_max_map_count:file { open read getattr };
+allow untrusted_app tmpfs:lnk_file { read };
+allow untrusted_app self:udp_socket { ioctl };
+# Read /mnt/sdcard symlink.
+dontaudit untrusted_app mnt_sdcard_file:lnk_file r_file_perms;
+dontaudit untrusted_app mnt_vendor_file:file { open read getattr };
+dontaudit untrusted_app proc_version:file { read };
+dontaudit untrusted_app vm_data_file:dir { getattr };
+dontaudit untrusted_app block_device:dir { search };
+dontaudit untrusted_app apex_info_file:file { getattr };
+dontaudit untrusted_app linkerconfig_file:dir { getattr };
+dontaudit untrusted_app mirror_data_file:dir { getattr };
+dontaudit untrusted_app user_profile_data_file:dir { getattr };
+dontaudit untrusted_app fuse_device:chr_file { getattr };

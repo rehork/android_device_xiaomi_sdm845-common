@@ -1,0 +1,7 @@
+allow system_app {
+    storaged
+    system_suspend
+}:binder { call };
+
+# Allow Settings app to read settingslib properties
+get_prop(system_app, settingslib_prop)

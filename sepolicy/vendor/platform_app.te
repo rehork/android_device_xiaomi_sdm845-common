@@ -1,0 +1,9 @@
+# Face Unlock
+get_prop(platform_app, camera_prop)
+
+# FPS info
+allow platform_app sysfs_graphics:file r_file_perms;
+
+get_prop(platform_app, vendor_audio_prop)
+
+allow platform_app user_profile_data_file:dir r_dir_perms;

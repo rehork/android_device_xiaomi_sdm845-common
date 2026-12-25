@@ -1,0 +1,2 @@
+allow vold same_process_hal_file:file { read open getattr };
+allow vold mnt_product_file:dir search;

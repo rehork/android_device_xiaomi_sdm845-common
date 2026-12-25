@@ -1,0 +1,10 @@
+# Allow untrusted applications to read /proc/sys/vm/max_map_count
+allow untrusted_app proc_max_map_count:file { open read getattr };
+allow untrusted_app tmpfs:lnk_file { read };
+dontaudit untrusted_app block_device:dir { search };
+dontaudit untrusted_app firmware_file:dir { getattr };
+dontaudit untrusted_app mnt_vendor_file:dir { search };
+dontaudit untrusted_app firmware_file:filesystem { getattr };
+dontaudit untrusted_app adsprpcd_file:dir { getattr };
+dontaudit untrusted_app bt_firmware_file:dir { getattr };
+dontaudit untrusted_app bt_firmware_file:filesystem { getattr };
