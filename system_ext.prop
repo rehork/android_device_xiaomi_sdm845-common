@@ -1,0 +1,9 @@
+# DPM
+persist.vendor.dpm.feature=11
+persist.vendor.dpm.loglevel=0
+
+# RIL
+telephony.active_modems.max_count=2
+
+# Logs 
+persist.log.tag.ACDB-LOADER=S

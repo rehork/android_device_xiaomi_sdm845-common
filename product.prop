@@ -1,0 +1,31 @@
+# enable debugging
+#persist.sys.usb.config=mtp,adb
+#ro.adb.secure=0
+#ro.debuggable=1
+#ro.secure=0
+
+# Animation override
+#persist.sys.activity_anim_perf_override=true
+
+# App
+ro.launcher.blur.appLaunch=0
+
+
+# Camera
+ro.hardware.camera=xiaomi
+
+# IMS
+persist.vendor.data.iwlan.enable=true
+persist.vendor.radio.mt_sms_ack=30
+ro.telephony.block_binder_thread_on_incoming_calls=false
+
+# Logs
+persist.log.tag.OpenGLRenderer=S
+
+# LMKD
+ro.lmk.psi_partial_stall_ms=100
+ro.lmk.psi_complete_stall_ms=700
+ro.lmk.thrashing_limit=70
+ro.lmk.thrashing_limit_decay=30
+ro.lmk.swap_util_max=100
+ro.lmk.swap_free_low_percentage=15
